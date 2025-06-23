@@ -1,7 +1,7 @@
 package com.fnetrix.authservice.controller
 
-package com.fnetrix.authservice.controllers
-
+import com.fnetrix.authservice.dto.TenantRegisterRequest
+import com.fnetrix.authservice.dto.TenantUpdateRequest
 import com.fnetrix.authservice.models.Tenant
 import com.fnetrix.authservice.services.TenantService
 import org.springframework.http.ResponseEntity
