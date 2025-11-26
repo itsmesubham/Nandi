@@ -45,7 +45,7 @@ dependencies {
     // PostgreSQL Driver
     implementation("org.postgresql:postgresql:42.7.2")
     // Kotlin Reflect
-    implementation("org.jetbrains.kotlin:kotlin-reflect:1.7.10")
+    implementation("org.jetbrains.kotlin:kotlin-reflect:2.0.21")
     // Jackson Kotlin Module for JSON Serialization/Deserialization
     implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
     // Guava
@@ -58,6 +58,10 @@ dependencies {
     implementation("software.amazon.awssdk:url-connection-client:2.27.18")
     implementation("software.amazon.awssdk:s3:2.27.18")
     implementation("software.amazon.awssdk:core:2.27.18")
+    // Parquet storage for click logs
+    implementation("org.apache.parquet:parquet-avro:1.13.1")
+    implementation("org.apache.hadoop:hadoop-common:3.3.6")
+    implementation("org.apache.hadoop:hadoop-aws:3.3.6")
     // Testing Dependencies
     testImplementation("org.springframework.boot:spring-boot-starter-test") {
         exclude(module = "junit-vintage-engine")
